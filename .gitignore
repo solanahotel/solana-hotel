@@ -1,0 +1,54 @@
+# ── Secrets (never commit) ──────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+**/config.ini
+!**/config.ini.example
+*secret*.json
+credentials*
+
+# ── Game assets (not redistributed) ─────────────────────────────────
+**/bundled/
+**/nitro-swf/
+**/nitro-assets/
+**/nitro-converter/
+**/dcr/
+**/c_images/
+**/gamedata/
+**/hof_furni/
+*.swf
+*.nitro
+
+# ── Dependencies & build output ─────────────────────────────────────
+node_modules/
+vendor/
+dist/
+build/
+target/
+*.jar
+*.class
+public/build/
+
+# ── Laravel runtime ─────────────────────────────────────────────────
+storage/clockwork/
+storage/debugbar/
+storage/framework/
+storage/logs/
+storage/app/
+bootstrap/cache/
+public/storage
+
+# ── Database data / dumps with potential PII ────────────────────────
+/database/
+*.sqlite
+
+# ── Logs & misc ─────────────────────────────────────────────────────
+*.log
+.DS_Store
+.idea/
+.vscode/
